@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chill'n Shakers | Admin Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="admin">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="admin.html">
+        <img class="brand-logo" src="lugu.jpg" alt="Chill'n Shakers logo">
+        <span class="brand-text">
+          Chill'n Shakers
+          <small>Admin Dashboard</small>
+        </span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link active" href="admin.html">Admin</a>
+        <a class="nav-link" href="logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-section">
+    <section class="page-header">
+      <p class="mini-label">Admin View</p>
+      <h1 class="page-title">DASHBOARD</h1>
+      <p class="lead-text">
+        This page displays all registered users, inquiries, and reservations saved in localStorage.
+      </p>
+      <div id="adminMessage" class="message-box" aria-live="polite"></div>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <h3>Registered Users</h3>
+        <div id="totalUsers" class="stat-value">0</div>
+      </article>
+      <article class="stat-card">
+        <h3>Inquiries</h3>
+        <div id="totalInquiries" class="stat-value">0</div>
+      </article>
+      <article class="stat-card">
+        <h3>Reservations</h3>
+        <div id="totalReservations" class="stat-value">0</div>
+      </article>
+    </section>
+
+    <section class="table-grid">
+      <article class="table-panel">
+        <h2>Registered Users</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Contact Number</th>
+                <th>Address</th>
+                <th>Username</th>
+              </tr>
+            </thead>
+            <tbody id="usersTableBody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="table-panel">
+        <h2>Inquiries</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Subject</th>
+                <th>Message</th>
+                <th>Preferred Contact</th>
+                <th>Submitted At</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="inquiriesTableBody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="table-panel">
+        <h2>Reservations</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Event Name</th>
+                <th>Event Type</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Venue</th>
+                <th>Guests</th>
+                <th>Service / Package</th>
+                <th>Notes</th>
+                <th>Submitted At</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="reservationsTableBody"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

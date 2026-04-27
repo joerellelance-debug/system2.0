@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chill'n Shakers | Register</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="register">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="lugu.jpg" alt="Chill'n Shakers logo">
+        <span class="brand-text">
+          Chill'n Shakers
+          <small>Customer Registration</small>
+        </span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-section">
+    <section class="page-header">
+      <p class="mini-label">Register</p>
+      <h1 class="page-title">Create a customer account</h1>
+      <p class="lead-text">Fill in your details below.</p>
+    </section>
+
+    <section class="form-panel">
+      <h2>Registration Form</h2>
+      <form id="registerForm">
+        <div class="form-grid">
+          <div class="field-span-2">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Juan Dela Cruz" required>
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          </div>
+
+          <div>
+            <label for="contactNumber">Contact Number</label>
+            <input id="contactNumber" name="contactNumber" type="tel" placeholder="09XXXXXXXXX" required>
+          </div>
+
+          <div class="field-span-2">
+            <label for="address">Address</label>
+            <input id="address" name="address" type="text" placeholder="Street, barangay, city" required>
+          </div>
+
+          <div>
+            <label for="registerUsername">Username</label>
+            <input id="registerUsername" name="username" type="text" placeholder="Choose a username" required>
+          </div>
+
+          <div>
+            <label for="registerPassword">Password</label>
+            <input id="registerPassword" name="password" type="password" placeholder="Create a password" required>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <button type="submit">Register Account</button>
+          <a class="button secondary" href="login.html">Go to Login</a>
+        </div>
+
+        <div id="registerMessage" class="message-box" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chill'n Shakers | Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="lugu.jpg" alt="Chill'n Shakers logo">
+        <span class="brand-text">
+          Chill'n Shakers
+          <small>Customer and Admin Login</small>
+        </span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-section">
+    <section class="page-header">
+      <p class="mini-label">Login</p>
+      <h1 class="page-title">Access your account</h1>
+      <p class="lead-text">
+        Customers are redirected to the dashboard after login.
+      </p>
+    </section>
+
+    <section class="form-panel">
+      <h2>Login Form</h2>
+      <form id="loginForm">
+        <div class="form-grid">
+          <div class="field-span-2">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" placeholder="Enter your username" required>
+          </div>
+
+          <div class="field-span-2">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter your password" required>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <button type="submit">Login</button>
+          <a class="button secondary" href="register.html">Create Account</a>
+        </div>
+
+        <div id="loginMessage" class="message-box" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

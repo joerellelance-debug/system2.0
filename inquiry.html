@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chill'n Shakers | Inquiry</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="inquiry">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="dashboard.html">
+        <img class="brand-logo" src="lugu.jpg" alt="Chill'n Shakers logo">
+        <span class="brand-text">
+          Chill'n Shakers
+          <small>Customer Inquiry</small>
+        </span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="inquiry.html">Inquiry</a>
+        <a class="nav-link" href="reservation.html">Reservation</a>
+        <a class="nav-link" href="logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-section">
+    <section class="page-header">
+      <p class="mini-label">Inquiry Form</p>
+      <h1 class="page-title">Send your question or concern</h1>
+      <p class="lead-text">Use this page for service questions, package requests, or availability inquiries.</p>
+    </section>
+
+    <section class="form-panel">
+      <h2>Customer Inquiry</h2>
+      <form id="inquiryForm">
+        <div class="form-grid">
+          <div class="field-span-2">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Example: Catering package for birthday" required>
+          </div>
+
+          <div class="field-span-2">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your inquiry here..." required></textarea>
+          </div>
+
+          <div class="field-span-2">
+            <label for="preferredContact">Preferred Contact</label>
+            <select id="preferredContact" name="preferredContact" required>
+              <option value="">Select preferred contact method</option>
+              <option value="Phone Call">Phone Call</option>
+              <option value="Text Message">Text Message</option>
+              <option value="Email">Email</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <button type="submit">Submit Inquiry</button>
+          <a class="button secondary" href="dashboard.html">Back to Dashboard</a>
+        </div>
+
+        <div id="inquiryMessage" class="message-box" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

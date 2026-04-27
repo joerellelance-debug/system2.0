@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chill'n Shakers | Reservation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reservation">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="dashboard.html">
+        <img class="brand-logo" src="lugu.jpg" alt="Chill'n Shakers logo">
+        <span class="brand-text">
+          Chill'n Shakers
+          <small>Reservation Request</small>
+        </span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="inquiry.html">Inquiry</a>
+        <a class="nav-link active" href="reservation.html">Reservation</a>
+        <a class="nav-link" href="logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-section">
+    <section class="page-header">
+      <p class="mini-label">Reservation Form</p>
+      <h1 class="page-title">Submit your event reservation details</h1>
+      <p class="lead-text">
+        This page collects the basic event information needed for a reservation request review.
+      </p>
+    </section>
+
+    <section class="form-panel">
+      <h2>Reservation Request</h2>
+      <form id="reservationForm">
+        <div class="form-grid">
+          <div>
+            <label for="eventName">Event Name</label>
+            <input id="eventName" name="eventName" type="text" placeholder="Example: Anna's Debut" required>
+          </div>
+
+          <div>
+            <label for="eventType">Event Type</label>
+            <input id="eventType" name="eventType" type="text" placeholder="Birthday, wedding, corporate event" required>
+          </div>
+
+          <div>
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+
+          <div>
+            <label for="time">Time</label>
+            <input id="time" name="time" type="time" required>
+          </div>
+
+          <div class="field-span-2">
+            <label for="venue">Venue</label>
+            <input id="venue" name="venue" type="text" placeholder="Event location or venue address" required>
+          </div>
+
+          <div>
+            <label for="guests">Number of Guests</label>
+            <input id="guests" name="guests" type="number" min="1" placeholder="Estimated number of guests" required>
+          </div>
+
+          <div>
+            <label for="servicePackage">Service / Package</label>
+            <div class="multi-select" data-multi-select>
+              <button
+                id="servicePackage"
+                class="multi-select-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="servicePackageMenu"
+              >
+                Select one or more services
+              </button>
+              <div id="servicePackageMenu" class="multi-select-menu">
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Foodcarts"> Foodcarts</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Grazing Table"> Grazing Table</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Donut Wall"> Donut Wall</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Beer Station"> Beer Station</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Cold Brew Station"> Cold Brew Station</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Perfume Bar"> Perfume Bar</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Photobooth"> Photobooth</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Selfie Mirror"> Selfie Mirror</label>
+                <label class="multi-select-option"><input type="checkbox" name="servicePackage" value="Coffee Over Flowing"> Coffee Over Flowing</label>
+              </div>
+            </div>
+            <p class="helper-text">Click the field to open the list and select one or more packages.</p>
+          </div>
+
+          <div class="field-span-2">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" placeholder="Additional requests or special instructions"></textarea>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <button type="submit">Submit Reservation</button>
+          <a class="button secondary" href="dashboard.html">Back to Dashboard</a>
+        </div>
+
+        <div id="reservationMessage" class="message-box" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

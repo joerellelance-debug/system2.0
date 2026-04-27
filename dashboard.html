@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chill'n Shakers | Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="dashboard">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="dashboard.html">
+        <img class="brand-logo" src="lugu.jpg" alt="Chill'n Shakers logo">
+        <span class="brand-text">
+          Chill'n Shakers
+          <small>Customer Dashboard</small>
+        </span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link active" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="inquiry.html">Inquiry</a>
+        <a class="nav-link" href="reservation.html">Reservation</a>
+        <a class="nav-link" href="logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-section">
+    <section class="page-header">
+      <p class="mini-label">Customer Area</p>
+      <h1 class="page-title">Welcome, <span id="welcomeName">Customer</span></h1>
+      <p class="lead-text">
+        This simple dashboard lets you send inquiries, submit reservation requests, and log out safely.
+      </p>
+    </section>
+
+    <section class="action-grid">
+      <article class="action-card">
+        <h3>Send an Inquiry</h3>
+        <p>Ask about packages, schedules, or available services.</p>
+        <a class="button" href="inquiry.html">Open Inquiry Page</a>
+      </article>
+
+      <article class="action-card">
+        <h3>Make a Reservation</h3>
+        <p>Provide your event details so the business can review your request.</p>
+        <a class="button" href="reservation.html">Open Reservation Page</a>
+      </article>
+
+      <article class="action-card">
+        <h3>Logout</h3>
+        <p>End your current session and return to the website home page.</p>
+        <a class="button secondary" href="logout.html">Logout</a>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
